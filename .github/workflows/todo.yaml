@@ -10,9 +10,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5.1.0
 
-      - uses: alstr/todo-to-issue-action@v5
+      - uses: alstr/todo-to-issue-action@v5.1.15
         id: todo
         with:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
