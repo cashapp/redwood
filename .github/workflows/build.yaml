@@ -130,7 +130,7 @@ jobs:
           if-no-files-found: error
 
   screenshot-tests:
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v5.1.0
         with:
@@ -178,7 +178,7 @@ jobs:
       - run: ./gradlew :redwood-treehouse-host:check
 
   sample-counter:
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v5.1.0
       - uses: actions/setup-java@v5.7.0
@@ -219,7 +219,7 @@ jobs:
           script: ./gradlew -p samples/counter connectedCheck
 
   sample-emoji:
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v5.1.0
       - uses: actions/setup-java@v5.7.0
@@ -260,7 +260,7 @@ jobs:
   #        script: ./gradlew -p samples/emoji-search connectedCheck
 
   test-app:
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v5.1.0
       - uses: actions/setup-java@v5.7.0
